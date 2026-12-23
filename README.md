@@ -42,8 +42,8 @@ V+%7C+MIPS+%7C+RTL+Design;SystemVerilog+%7C+UVM+%7C+Python)](https://git.io/typi
 ---
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUsername&layout=compact&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RahulNaikDK&show_icons=true&theme=radical)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RahulNaikDK&layout=compact&theme=radical)
 
 ---
 
